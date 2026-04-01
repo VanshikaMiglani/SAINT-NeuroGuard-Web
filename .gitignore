@@ -1,0 +1,39 @@
+# Node / Next
+node_modules/
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Env / secrets
+.env
+.env.*
+backend/.env
+backend/.env.*
+
+# Databases / local runtime
+*.db
+*.sqlite
+*.sqlite3
+
+# Build/artifacts/temp
+artifacts/
+.tmp_friend_doc_media/
+.tmp_final_doc_images/
+dist/
+build/
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
+
+raw_data/
+.tmp_*
+components/javascript_practice/
